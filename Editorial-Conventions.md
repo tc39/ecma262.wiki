@@ -34,6 +34,7 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
   * "Error object" and variants, to make it clear it's talking about a value rather than an exceptional condition
   * "RegExp object", to distinguish it from RegExp literals
   * "Proxy object" because it reads a little better
+* don't use increment/decrement, increase/decrease, or add/subtract; instead, use the regular facilities, as in `set _x_ to _x_ + 1`
 
 ### Constructing Lists
 
