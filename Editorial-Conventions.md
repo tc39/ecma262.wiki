@@ -39,6 +39,9 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
   * "RegExp object", to distinguish it from RegExp literals
   * "Proxy object" because it reads a little better
 * don't use increment/decrement, increase/decrease, or add/subtract; instead, use the regular facilities, as in `set _x_ to _x_ + 1`
+* append or prepend a value to a List using `append _x_ to _list` or `prepend _x_ to _list`, respectively
+* to test whether a List is empty, use `_list_ is empty` or `_list_ is not empty`, respectively
+* to access the first element of a List whose length is known to be 1, use `the sole element of _list_`
 
 ### Constructing Lists
 
