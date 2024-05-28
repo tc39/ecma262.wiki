@@ -66,6 +66,8 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 
 ## Text Conventions
 
+NOTE: [ecmarkup](https://github.com/tc39/ecmarkup) enforces many typographic conventions, most of which are not listed here
+
 * include Oxford commas
 * denote all characters literally, using HTML entities only as required by HTML syntax
 * use this spacing for Records: `{ [[key1]]: value1, [[key2]]: value2 }`
