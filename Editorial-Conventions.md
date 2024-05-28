@@ -74,6 +74,7 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 * prefer spec enums over sentinel values like -1
 * do not re-use the same spec enum value in unrelated places (excepting `~unused~`)
 * Avoid reifying types, such as through the use of the [`Type` macro](https://tc39.es/ecma262/#sec-ecmascript-data-types-and-values). Instead, do a type test using `_x_ is a/an Y` if possible.
+* do not mutate Completion Records
 
 ## Text Conventions
 
