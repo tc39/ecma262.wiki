@@ -60,4 +60,4 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
 * denote all characters literally, using HTML entities only as required by HTML syntax
 * use this spacing for Records: `{ [[key1]]: value1, [[key2]]: value2 }`
 * use this spacing for Lists: `« value1, value2 »`
-* always either *+0*<sub>𝔽</sub> or *-0*<sub>𝔽</sub>, never *0*<sub>𝔽</sub>
+* always indicate the sign of floating point zeroes using either *+0*<sub>𝔽</sub> or *-0*<sub>𝔽</sub>; never use *0*<sub>𝔽</sub>
