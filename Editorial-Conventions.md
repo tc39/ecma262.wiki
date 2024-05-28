@@ -4,7 +4,7 @@
 
 *TODO*
 
-* use consistent phrasing whenever possible
+* use consistent phrasing as much as possible
 * without loss of readability, minimise the number of foundational concepts in the spec
 * consider how each change will affect the full variety of potential spec consumers
 * so that fragment links continue to bring the visitor to the most relevant position in the current document, preserve old IDs (using the `oldids` attribute if necessary)
