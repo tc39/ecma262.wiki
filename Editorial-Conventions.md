@@ -34,8 +34,17 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
   * "Error object" and variants, to make it clear it's talking about a value rather than an exceptional condition
   * "RegExp object", to distinguish it from RegExp literals
   * "Proxy object" because it reads a little better
-* outside of AO argument lists, construct Lists using `a List whose elements are` (2+), `a List whose sole element is` (1), or `a new empty List` (0); inside AO argument lists, construct Lists using double angle brackets (&laquo;&raquo;)
-* invoke AOs that return `~unused~` only from the top level of a step, using the verb "perform"
+
+### Constructing Lists
+
+Outside of AO argument lists, construct Lists using:
+
+* `the list-concatenation of` some other Lists; see [list-concatenation](https://tc39.es/ecma262/#list-concatenation)
+* `a List whose elements are` (2+),
+* `a List whose sole element is` (1),
+* `a new empty List` (0)
+
+Inside AO argument lists, construct Lists using double angle brackets (&laquo;&raquo;).
 
 ### Comparisons
 * use `=`, <code>&ne;</code>, `<`, <code>&le;</code>, `>`, and <code>&ge;</code> for mathematical value and bigint comparisons (except in asserts); prefer `=` over <code>&ne;</code>
@@ -53,6 +62,7 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
 
 * in algorithm steps, each alias should only be introduced (such as with "Let") at most once for any possible trace through the algorithm
 * in an "if" with an "else", either both have substeps or neither do
+* invoke AOs that return `~unused~` only from the top level of a step, using the verb "perform"
 
 ## Text Conventions
 
