@@ -42,6 +42,11 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
 * append or prepend a value to a List using `append _x_ to _list` or `prepend _x_ to _list`, respectively
 * to test whether a List is empty, use `_list_ is empty` or `_list_ is not empty`, respectively
 * to access the first element of a List whose length is known to be 1, use `the sole element of _list_`
+* to create an untagged union,
+  * If all types have >1 inhabitant, use `an A` (for 1 type), `either an A or a B` (for 2), or `either an A, a B, or a C`, etc. (for 3+)
+  * Else, if all types are singletons, use `A` (for 1 type), `either A or B` (for 2), or `one of A, B, or C`, etc. (for 3+)
+  * Else, use `A or B`, where A is the union of all of the types with >1 inhabitant and B is the union of all of the singletons
+    * TODO: what about when there's 2 singletons?
 
 ### Constructing Lists
 
