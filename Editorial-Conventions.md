@@ -58,8 +58,8 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 * use `=`, <code>&ne;</code>, `<`, <code>&le;</code>, `>`, and <code>&ge;</code> for mathematical value and bigint comparisons (except in asserts); prefer `=` over <code>&ne;</code>
 * use `is`, `is not`, `<`, <code>&le;</code>, `>`, and <code>&ge;</code> for number comparisons
 * use `SameValue(..., ...) is *true*` for equality comparison of symbols (except well-known) / objects / unknown ECMAScript language values
-* use `is` and `is not` for equality comparison of all other values, including booleans, strings, well-known symbols, null, undefined, enums, etc; avoid "is different from" or "is the same as"
-* prefer "if a is either b or c" over "if a is b or a is c"; use "any of" in place of "either" when more than 2 options
+* use `is` and `is not` for equality comparison of all other values, including booleans, strings, well-known symbols, null, undefined, enums, etc; don't use "is different from" or "is the same as"
+* prefer "if a is either b or c" over "if a is b or a is c"; use "one of" in place of "either" when more than 2 options
 * prefer "if a is c and b is c" over "if a and b are both c"
 * presence in a List is tested with `_list_ contains _element_` or `_list_ does not contain _element_`, not `_element_ is an element of _list_` or `_element_ is in _list_`
 * don't say `the value of _a_`; just use `_a_`
@@ -73,6 +73,7 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 * invoke AOs that return `~unused~` only from the top level of a step, using the verb "perform"
 * prefer spec enums over sentinel values like -1
 * do not re-use the same spec enum value in unrelated places (excepting `~unused~`)
+* Avoid reifying types, such as through the use of the [`Type` macro](https://tc39.es/ecma262/#sec-ecmascript-data-types-and-values). Instead, do a type test using `_x_ is a/an Y` if possible.
 
 ## Text Conventions
 
