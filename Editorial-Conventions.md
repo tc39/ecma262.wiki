@@ -1,6 +1,10 @@
+**TODO:** add a symbol marking things that are enforced by ecmarkup?
+
 ## General Principles
 
 *TODO*
+
+* so that fragment links continue to bring the visitor to the most relevant position in the current document, preserve old IDs, using the `oldids` attribute if necessary
 
 ### Ecma TOOLS-011
 
@@ -14,7 +18,7 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
 
   We use [Unicode](https://www.unicode.org/versions/latest) for representation of text, not any of the listed Ecma standards for text encoding. Because of that, we follow Unicode conventions for character naming and code point references.
 
-## Phrasing
+## Phrasing Conventions
 
 * use [`%` notation](https://tc39.es/ecma262/#sec-well-known-intrinsic-objects) to infer to intrinsic objects, not "the initial value of"
 * test for presence of a field using `_record_ has a/an [[X]] field`, not `_record_.[[X]] is present`
@@ -24,6 +28,14 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
   * the SDO does not return a completion record
   * the SDO invocation does not occur within an AO invocation
 * a grammar production "matches" some source text, and source text "is matched by" some grammar production; never the other way around
+* don't unnecessarily qualify *object* types with the word "object"; `_x_ is an Array`, not  `_x_ is an Array object`, with the following exceptions:
+  * when referring to an exotic object in a context which emphasizes its exotic nature, use `an X exotic object`
+  * "Set object", to distinguish from the spec-internal type of the same name
+  * "Error object" and variants, to make it clear it's talking about a value rather than an exceptional condition
+  * "RegExp object", to distinguish it from RegExp literals
+  * "Proxy object" because it reads a little better
+* outside of AO argument lists, construct Lists using `a List whose elements are` (2+), `a List whose sole element is` (1), or `a new empty List` (0); inside AO argument lists, construct Lists using double angle brackets (&laquo;&raquo;)
+* invoke AOs that return `~unused~` only from the top level of a step, using the verb "perform"
 
 ### Comparisons
 * use `=`, <code>&ne;</code>, `<`, <code>&le;</code>, `>`, and <code>&ge;</code> for mathematical value and bigint comparisons (except in asserts); prefer `=` over <code>&ne;</code>
@@ -36,3 +48,16 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
 * don't say `the value of _a_`; just use `_a_`
 * prefer "if a or b" over "if a or if b"; prefer "if a and b" over "if a and if b"
 * prefer "whose _ is _" over "whose _ is that of _"
+
+## Algorithm Conventions
+
+* in algorithm steps, each alias should only be introduced (such as with "Let") at most once for any possible trace through the algorithm
+* in an "if" with an "else", either both have substeps or neither do
+
+## Text Conventions
+
+* include Oxford commas
+* denote all characters literally, using HTML entities only as required by HTML syntax
+* use this spacing for Records: `{ [[key1]]: value1, [[key2]]: value2 }`
+* use this spacing for Lists: `« value1, value2 »`
+* always either *+0*<sub>𝔽</sub> or *-0*<sub>𝔽</sub>, never *0*<sub>𝔽</sub>
