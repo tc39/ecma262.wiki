@@ -24,7 +24,7 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
 
 ## Phrasing Conventions
 
-* use [`%` notation](https://tc39.es/ecma262/#sec-well-known-intrinsic-objects) to infer to intrinsic objects, not "the initial value of"
+* use [`%` notation](https://tc39.es/ecma262/#sec-well-known-intrinsic-objects) to refer to intrinsic objects, not "the initial value of"
 * test for presence of a field using `_record_ has a/an [[X]] field`, not `_record_.[[X]] is present`
 * use `a`/`an`/`a new` for creating and referencing values with identity; use `the` for referencing values without identity
 * in an SDO invocation, use "the" before the SDO name iff all of the following hold:
@@ -40,7 +40,7 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
   * "Proxy object" because it reads a little better
 * don't use increment/decrement, increase/decrease, or add/subtract; instead, use the regular facilities, as in `set _x_ to _x_ + 1`
 * append or prepend a value to a List using `append _x_ to _list` or `prepend _x_ to _list`, respectively
-* to test whether a List is empty, use `_list_ is empty` or `_list_ is not empty`, respectively
+* to test whether a List is empty, use `_list_ is empty` or `_list_ is not empty`
 * to access the first element of a List whose length is known to be 1, use `the sole element of _list_`
 * to create an untagged union of types,
   * If all types are singletons, use `A` (for 1 type), `either A or B` (for 2), or `one of A, B, or C` (for 3+)
