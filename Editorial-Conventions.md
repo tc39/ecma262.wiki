@@ -45,6 +45,7 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
 * to create an untagged union of types,
   * If all types are singletons, use `A` (for 1 type), `either A or B` (for 2), or `one of A, B, or C` (for 3+)
   * Else, use `an A` (for 1 type), `either an A or a B` (for 2), or `either an A, a B, or a C` (for 3+) where all types with >1 inhabitant are listed before all singletons
+* prefer `the empty String` over `*""*`
 
 ### Constructing Lists
 
