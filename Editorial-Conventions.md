@@ -72,7 +72,7 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 ## Algorithm Conventions
 
 * in algorithm steps, each alias should only be introduced (such as with "Let") at most once for any possible trace through the algorithm
-* in an "if" with an "else", either both have substeps or neither do
+* in an if/else or if/else-if/else, either all branches are given substeps or all branches are collapsed
 * invoke AOs that return `~unused~` only from the top level of a step, using the verb "perform"
 * prefer spec enums over sentinel values like -1
 * do not re-use the same spec enum value in unrelated places (excepting `~unused~`)
