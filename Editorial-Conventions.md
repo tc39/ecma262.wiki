@@ -80,6 +80,7 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 * Avoid reifying types, such as through the use of the [`Type` macro](https://tc39.es/ecma262/#sec-ecmascript-data-types-and-values). Instead, do a type test using `_x_ is a/an Y` if possible.
 * do not mutate Completion Records
 * when returning a constant after comparing it to an alias, return the constant, not the alias: `If _x_ is *null*, return *null*.`
+* prefer "is a throw completion", "is a normal completion", etc. [shorthands](https://tc39.es/ecma262/#sec-completion-record-specification-type) over comparing against the `[[Type]]` slot of a Completion Record
 
 ## Text Conventions
 
