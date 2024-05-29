@@ -1,8 +1,12 @@
 **WIP**
 
-* engine implementers
-* new JavaScript programmers
-* experienced JavaScript programmers
+* implementers
+  * engines
+  * transpilers
+  * polyfills
+* JavaScript programmers
+  * newcomers
+  * veterans
 * JavaScript educators and documentation writers
 * academics studying JavaScript and language historians
 * automated tooling
