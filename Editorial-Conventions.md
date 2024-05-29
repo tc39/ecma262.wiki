@@ -65,12 +65,13 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 * prefer "if a is either b or c" over "if a is b or a is c"; use "one of" in place of "either" when more than 2 options
 * prefer "if a is c and b is c" over "if a and b are both c"
 * presence in a List is tested with `_list_ contains _element_` or `_list_ does not contain _element_`, not `_element_ is an element of _list_` or `_element_ is in _list_`
-* don't say `the value of _a_`; just use `_a_`
-* prefer "if a or b" over "if a or if b"; prefer "if a and b" over "if a and if b"
 * prefer "whose _ is _" over "whose _ is that of _"
+* when performing an equality comparison between an alias and a constant, the alias should be on the LHS and the constant should be on the RHS
 
 ## Algorithm Conventions
 
+* don't say `the value of _a_`; just use `_a_`
+* prefer "if a or b" over "if a or if b"; prefer "if a and b" over "if a and if b"
 * in algorithm steps, each alias should only be introduced (such as with "Let") at most once for any possible trace through the algorithm
 * in an if/else or if/else-if/else, either all branches are given substeps or all branches are collapsed
 * invoke AOs that return `~unused~` only from the top level of a step, using the verb "perform"
@@ -78,6 +79,7 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 * do not re-use the same spec enum value in unrelated places (excepting `~unused~`)
 * Avoid reifying types, such as through the use of the [`Type` macro](https://tc39.es/ecma262/#sec-ecmascript-data-types-and-values). Instead, do a type test using `_x_ is a/an Y` if possible.
 * do not mutate Completion Records
+* when returning a constant after comparing it to an alias, return the constant, not the alias: `If _x_ is *null*, return *null*.`
 
 ## Text Conventions
 
