@@ -78,7 +78,7 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 * invoke AOs that return `~unused~` only from the top level of a step, using the verb "perform"
 * prefer spec enums over sentinel values like -1
 * do not re-use the same spec enum value in unrelated places (excepting `~unused~`)
-* Do not make dynamic references to AOs or alias AOs. Refer only to AOs in calling position.
+* do not make dynamic references to AOs or alias AOs; only refer to AOs in calling position
 * do not mutate Completion Records
 * when returning a constant after comparing it to an alias, return the constant, not the alias: `If _x_ is *null*, return *null*.`
 * prefer "is a throw completion", "is a normal completion", etc. [shorthands](https://tc39.es/ecma262/#sec-completion-record-specification-type) over comparing against the `[[Type]]` slot of a Completion Record
