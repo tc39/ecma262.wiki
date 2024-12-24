@@ -84,6 +84,7 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 * prefer "is a throw completion", "is a normal completion", etc. [shorthands](https://tc39.es/ecma262/#sec-completion-record-specification-type) over comparing against the `[[Type]]` slot of a Completion Record
 * lead with validation steps that early exit, then follow the happy path
 * prefer descriptive alias names over single-letter or abbreviated names, especially for longer-lived aliases
+* algorithm steps should do only 1 thing, don't try to do in 1 step what could be done in 2 or more
 
 ## Text Conventions
 
