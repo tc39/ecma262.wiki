@@ -6,7 +6,7 @@
 
 * use consistent phrasing as much as possible
 * without loss of readability, minimise the number of foundational concepts in the spec
-* consider how each change will affect the full variety of potential spec consumers
+* consider how each change will affect the full variety of [potential spec consumers](./Considered-Consumers)
 * so that fragment links continue to bring the visitor to the most relevant position in the current document, preserve old IDs (using the `oldids` attribute if necessary)
 * AO summaries are normative, so every claim they contain should be correct without further qualification. However, they can (and are expected to) omit some details so as to be more easily understandable. Additionally, AO summaries may provide relevant context that makes no claims about the behaviour of the AO.
 
