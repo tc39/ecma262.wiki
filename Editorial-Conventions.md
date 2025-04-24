@@ -72,6 +72,7 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 ## Algorithm Conventions
 
 * don't say `the value of _a_`; just use `_a_`
+* don't say "value" after the name of a spec type when following a [determiner](https://en.wikipedia.org/wiki/English_determiners): prefer "a String" over "a String value"
 * prefer "if a or b" over "if a or if b"; prefer "if a and b" over "if a and if b"
 * in algorithm steps, each alias should only be introduced (such as with "Let") at most once for any possible trace through the algorithm
 * in an if/else or if/else-if/else, either all branches are given substeps or all branches are collapsed
