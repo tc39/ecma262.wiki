@@ -26,7 +26,7 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
 
 * use [`%` notation](https://tc39.es/ecma262/#sec-well-known-intrinsic-objects) to refer to intrinsic objects, not "the initial value of"
 * test for presence of a field using `_record_ has a/an [[X]] field`, not `_record_.[[X]] is present`
-* use `a`/`an`/`a new` for creating and referencing values with identity; use `the` for referencing values without identity
+* use `a`/`an`/`a new` for creating and referencing [values with identity](https://tc39.es/ecma262/multipage/notational-conventions.html#sec-identity); use `the` for referencing values without identity
 * in an SDO invocation, use "the" before the SDO name iff all of the following hold:
   * the SDO name is a noun phrase
   * the SDO does not return a completion record
