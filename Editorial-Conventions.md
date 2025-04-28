@@ -28,7 +28,7 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
 * in an SDO invocation, use "the" before the SDO name iff all of the following hold:
   * the SDO name is a noun phrase
   * the SDO does not return a completion record
-  * the SDO invocation does not occur within an AO invocation
+  * the SDO invocation does not occur within the argument list of another AO invocation
 * a grammar production "matches" some source text, and source text "is matched by" some grammar production; never the other way around
 * don't unnecessarily qualify *object* types with the word "object"; `_x_ is an Array`, not  `_x_ is an Array object`, with the following exceptions:
   * when referring to an exotic object in a context which emphasizes its exotic nature, use `an X exotic object`
