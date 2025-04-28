@@ -11,3 +11,5 @@
 * academics studying JavaScript and language historians
 * automated tooling
 * authors of integrating specifications
+* ISO (for publishing as ISO/IEC 16262)
+* printers
