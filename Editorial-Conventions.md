@@ -7,12 +7,6 @@
 * consider how each change will affect the full variety of [potential spec consumers](./Considered-Consumers)
 * so that fragment links continue to bring the visitor to the most relevant position in the current document, preserve old IDs (using the `oldids` attribute if necessary)
 * AO summaries are normative, so every claim they contain should be correct without further qualification. However, they can (and are expected to) omit some details so as to be more easily understandable. Additionally, AO summaries may provide relevant context that makes no claims about the behaviour of the AO.
-* avoid unnecessarily dynamic things such as:
-  * embedding algorithm steps or AO names in table cells to be used as a makeshift virtual dispatch table
-  * constructing the name of an AO to invoke it (or internal slot to access it)
-  * aliasing AOs or internal slots
-  * coordinating through ambiently-available state instead of explicitly passed values
-  * etc.
 
 ### Ecma TOOLS-011
 
@@ -83,7 +77,12 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 * invoke AOs that return `~unused~` only from the top level of a step, using the verb "perform"
 * prefer spec enums over sentinel values like -1
 * do not re-use the same spec enum value in unrelated places (excepting `~unused~`)
-* do not make dynamic references to AOs or alias AOs; only refer to AOs in calling position
+* avoid unnecessarily dynamic things such as:
+  * embedding algorithm steps or AO names in table cells to be used as a makeshift virtual dispatch table
+  * constructing the name of an AO to invoke it (or internal slot to access it)
+  * aliasing AOs or internal slots
+  * coordinating through ambiently-available state instead of explicitly passed values
+  * etc.
 * do not mutate Completion Records
 * when returning a constant after comparing it to an alias, return the constant, not the alias: `If _x_ is *null*, return *null*.`
 * prefer "is a throw completion", "is a normal completion", etc. [shorthands](https://tc39.es/ecma262/#sec-completion-record-specification-type) over comparing against the `[[Type]]` slot of a Completion Record
