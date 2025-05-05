@@ -69,6 +69,7 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 
 ## Algorithm Conventions
 
+* assertion steps should not be necessary to understand an algorithm; a reader should interpret it the same if they are removed
 * don't say `the value of _a_`; just use `_a_`
 * don't say "value" after the name of a spec type when following a [determiner](https://en.wikipedia.org/wiki/English_determiners): prefer "a String" over "a String value"
 * do not use determiners or pronouns to refer to values from other steps (e.g. "that number"); instead uses aliases or repetition
