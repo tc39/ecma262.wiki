@@ -38,7 +38,7 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
   * "Proxy object" because it reads a little better
 * don't say `the value of _a_`; just use `_a_`
 * don't say "value" after the name of a spec type when following a [determiner](https://en.wikipedia.org/wiki/English_determiners): prefer "a String" over "a String value"
-* don't include unnecessary demonstrative determiners (`the String _v_` when `v` is already a `String`)
+* don't use demonstrative determiners as type assertions (`the String _v_` when `v` is already a `String`) when an assertion step can be used instead
 * don't use increment/decrement, increase/decrease, or add/subtract; instead, use the regular facilities, as in `set _x_ to _x_ + 1`
 * append or prepend a value to a List using `append _x_ to _list` or `prepend _x_ to _list`, respectively
 * to test whether a List is empty, use `_list_ is empty` or `_list_ is not empty`
@@ -73,7 +73,6 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 ## Algorithm Conventions
 
 * assertion steps should not be necessary to understand an algorithm; a reader should interpret it the same if they are removed
-* don't use determiners or pronouns to refer to values from other steps (e.g. "that number"); instead uses aliases or repetition
 * don't use demonstrative determiners as a hand-wavey way to perform a conversion (`the String _v_` when `v` is not a `String`)
 * prefer "if a or b" over "if a or if b"; prefer "if a and b" over "if a and if b"
 * in algorithm steps, each alias should only be introduced (such as with "Let") at most once for any possible trace through the algorithm
