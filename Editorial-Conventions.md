@@ -92,6 +92,8 @@ Inside AO argument lists, construct Lists using double angle brackets (&laquo;&r
 * lead with validation steps that early exit, then follow the happy path
 * prefer descriptive alias names over single-letter or abbreviated names, especially for longer-lived aliases
 * algorithm steps should do only 1 thing, don't try to do in 1 step what could be done in 2 or more
+* all calls which produce Completion Records should be annotated as `? Foo()`, `! Foo()`, or `Completion(Foo())` (except for the `NormalCompletion` AO and friends)
+* algorithms should either always produce a Completion Record or never produce a Completion Record
 
 ## Text Conventions
 
