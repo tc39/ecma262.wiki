@@ -1,5 +1,3 @@
-**TODO:** add a symbol marking things that are enforced by ecmarkup?
-
 ## General Principles
 
 * use consistent phrasing as much as possible
