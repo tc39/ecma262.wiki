@@ -38,24 +38,19 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
 * don't say "value" after the name of a spec type when following a [determiner](https://en.wikipedia.org/wiki/English_determiners): prefer "a String" over "a String value"
 * don't use demonstrative determiners as type assertions (`the String _v_` when `v` is already a `String`) when an assertion step can be used instead
 * don't use increment/decrement, increase/decrease, or add/subtract; instead, use the regular facilities, as in `set _x_ to _x_ + 1`
-* append or prepend a value to a List using `append _x_ to _list` or `prepend _x_ to _list`, respectively
-* to test whether a List is empty, use `_list_ is empty` or `_list_ is not empty`
-* to access the first element of a List whose length is known to be 1, use `the sole element of _list_`
 * to create an untagged union of types,
   * If all types are singletons, use `A` (for 1 type), `either A or B` (for 2), or `one of A, B, or C` (for 3+)
   * Else, use `an A` (for 1 type), `either an A or a B` (for 2), or `either an A, a B, or a C` (for 3+) where all types with >1 inhabitant are listed before all singletons
 * prefer `the empty String` over `*""*`
 
-### Constructing Lists
+### Lists
 
-Outside of AO argument lists, construct Lists using:
-
-* `the list-concatenation of` some other Lists; see [list-concatenation](https://tc39.es/ecma262/#list-concatenation)
-* `a List whose elements are` (2+),
-* `a List whose sole element is` (1),
-* `a new empty List` (0)
-
-Inside AO argument lists, construct Lists using double angle brackets (&laquo;&raquo;).
+* use `a new empty List` to construct an empty List outside of AO argument lists
+* inside AO argument lists, construct Lists using double angle brackets (&laquo;&raquo;).
+* use `the list-concatenation of` to construct a List from some other Lists; see [list-concatenation](https://tc39.es/ecma262/#list-concatenation)
+* append or prepend a value to a List using `append _x_ to _list` or `prepend _x_ to _list`, respectively
+* to test whether a List is empty, use `_list_ is empty` or `_list_ is not empty`
+* to access the first element of a List whose length is known to be 1, use `the sole element of _list_`
 
 ### Comparisons
 * use `=`, <code>&ne;</code>, `<`, <code>&le;</code>, `>`, and <code>&ge;</code> for mathematical value and bigint comparisons (except in asserts); prefer `=` over <code>&ne;</code>
