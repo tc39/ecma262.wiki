@@ -51,6 +51,7 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
 * append or prepend a value to a List using `append _x_ to _list` or `prepend _x_ to _list`, respectively
 * to test whether a List is empty, use `_list_ is empty` or `_list_ is not empty`
 * to access the first element of a List whose length is known to be 1, use `the sole element of _list_`
+* to get the length of a List, use `the number of elements in _list_`
 
 ### Comparisons
 * use `=`, <code>&ne;</code>, `<`, <code>&le;</code>, `>`, and <code>&ge;</code> for mathematical value and bigint comparisons (except in asserts); prefer `=` over <code>&ne;</code>
