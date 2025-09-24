@@ -18,6 +18,10 @@ Ecma maintains a "standard for standards", TOOLS-011, available on [the Ecma doc
 
   We use [Unicode](https://www.unicode.org/versions/latest) for representation of text, not any of the listed Ecma standards for text encoding. Because of that, we follow Unicode conventions for character naming and code point references.
 
+### [ISO/IEC Directives, Part 2](https://www.iso.org/sites/directives/current/part2/index.xhtml)
+
+Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no effort to follow these guidelines but are not opposed to adopting them where they can improve the readability or usability of the document for our considered consumers.
+
 ## Phrasing Conventions
 
 * use [`%` notation](https://tc39.es/ecma262/#sec-well-known-intrinsic-objects) to refer to intrinsic objects, not "the initial value of"
