@@ -80,6 +80,7 @@ Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no
 * prefer "if a or b" over "if a or if b"; prefer "if a and b" over "if a and if b"
 * in algorithm steps, each alias should only be introduced (such as with "Let") at most once for any possible trace through the algorithm
 * in an if/else or if/else-if/else, either all branches are given substeps or all branches are collapsed
+* in a collapsed (single-line) if/else, all branches should "do the same thing", e.g. set the same alias, return, perform, etc.
 * invoke AOs that return `~unused~` only from the top level of a step, using the verb "perform"
 * prefer spec enums over sentinel values like -1
 * do not re-use the same spec enum value in unrelated places (excepting `~unused~`)
