@@ -79,8 +79,11 @@ Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no
 * don't use demonstrative determiners as a hand-wavey way to perform a conversion (`the String _v_` when `v` is not a `String`)
 * prefer "if a or b" over "if a or if b"; prefer "if a and b" over "if a and if b"
 * in algorithm steps, each alias should only be introduced (such as with "Let") at most once for any possible trace through the algorithm
-* in an if/else or if/else-if/else, either all branches are given substeps or all branches are collapsed
+* in an if/else or if/else-if/else, either all branches are given substeps or all branches are collapsed (have no substeps)
 * in a single-line if/else, all branches should "do the same thing", e.g. set the same alias, return, perform, etc.
+* if an early-exiting if/else has just two branches (i.e. not an if-else cascade like in some Math functions), and the two branches are symmetric and short, prefer a single step
+* if an early-exiting if/else has more than two branches (i.e. is an if-else cascade), prefer multi-step, without a leading `Else,` on successive branches
+* if an early-exiting if/else has just two branches but the complexity of the two branches differs greatly (e.g. one branch has more steps than the other), prefer multi-step without a leading `Else,` on the else branch
 * invoke AOs that return `~unused~` only from the top level of a step, using the verb "perform"
 * prefer spec enums over sentinel values like -1
 * do not re-use the same spec enum value in unrelated places (excepting `~unused~`)
