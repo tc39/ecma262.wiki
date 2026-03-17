@@ -101,6 +101,8 @@ Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no
 * algorithm steps should do only 1 thing, don't try to do in 1 step what could be done in 2 or more
 * all calls which produce Completion Records should be annotated as `? Foo()`, `! Foo()`, or `Completion(Foo())` (except for the `NormalCompletion` AO and friends)
 * algorithms should either always produce a Completion Record or never produce a Completion Record
+* captured aliases in ACs should not be written to, even if the write is only observed within the AC
+* aliases that are captured by an AC should not be written to outside the AC after their capture
 
 ## Text Conventions
 
