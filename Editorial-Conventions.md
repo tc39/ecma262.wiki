@@ -53,8 +53,8 @@ Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no
 
 ### Lists
 
-* use `a new empty List` to construct an empty List outside of AO argument lists
-* inside AO argument lists, construct Lists using double angle brackets (&laquo;&raquo;).
+* use `a new empty List` to construct an empty List outside of AO argument lists and record initializers
+* inside AO argument lists and record initializers, construct Lists using double angle brackets (&laquo;&raquo;).
 * use `the list-concatenation of` to construct a List from some other Lists; see [list-concatenation](https://tc39.es/ecma262/#list-concatenation)
 * append or prepend a value to a List using `append _x_ to _list` or `prepend _x_ to _list`, respectively
 * to test whether a List is empty, use `_list_ is empty` or `_list_ is not empty`
