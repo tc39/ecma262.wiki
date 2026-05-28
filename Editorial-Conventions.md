@@ -71,7 +71,7 @@ Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no
 * presence in a List is tested with `_list_ contains _element_` or `_list_ does not contain _element_`, not `_element_ is an element of _list_` or `_element_ is in _list_`
 * prefer "whose _ is _" over "whose _ is that of _"
 * when performing an equality comparison between an alias and a constant, the alias should be on the LHS and the constant should be on the RHS
-* when comparing a value against both `undefined` and `null`, arbitrarily prefer the order "is either undefined or null" over "is either null or undefined" for consistency
+* when comparing a value against both `undefined` and `null`, prefer the order "is either undefined or null" over "is either null or undefined" for consistency
 
 ## Algorithm Conventions
 
