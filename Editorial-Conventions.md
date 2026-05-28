@@ -69,9 +69,9 @@ Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no
 * prefer "if a is either b or c" over "if a is b or a is c"; use "one of" in place of "either" when more than 2 options
 * prefer "if a is c and b is c" over "if a and b are both c"
 * presence in a List is tested with `_list_ contains _element_` or `_list_ does not contain _element_`, not `_element_ is an element of _list_` or `_element_ is in _list_`
-* prefer "whose _ is _" over "whose _ is that of _"
+* prefer `whose … is …` over `whose … is that of …`
 * when performing an equality comparison between an alias and a constant, the alias should be on the LHS and the constant should be on the RHS
-* when comparing a value against both `undefined` and `null`, prefer the order "is either undefined or null" over "is either null or undefined" for consistency
+* when comparing a value against both `undefined` and `null`, prefer the order `is either *undefined* or *null*` over `is either *null* or *undefined*` for consistency
 
 ## Algorithm Conventions
 
