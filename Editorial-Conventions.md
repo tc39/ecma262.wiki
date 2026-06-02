@@ -145,4 +145,5 @@ NOTE: [ecmarkup](https://github.com/tc39/ecmarkup) enforces many typographic con
 * denote all characters literally, using HTML entities only as required by HTML syntax
 * use this spacing for Records: `{ [[key1]]: value1, [[key2]]: value2 }`
 * use this spacing for Lists: `« value1, value2 »`
+* use “typographic double quotes” (U+201C and U+201D) in prose, not "straight quotes"
 * always indicate the sign of floating point zeroes using either *+0*<sub>𝔽</sub> or *-0*<sub>𝔽</sub>; never use *0*<sub>𝔽</sub>
