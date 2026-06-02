@@ -98,12 +98,44 @@ Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no
 * prefer "is a throw completion", "is a normal completion", etc. [shorthands](https://tc39.es/ecma262/#sec-completion-record-specification-type) over comparing against the `[[Type]]` slot of a Completion Record
 * prefer [`throw` shorthand](https://tc39.es/ecma262/#sec-throw-an-exception) over `return ThrowCompletion(...)`
 * lead with validation steps that early exit, then follow the happy path
-* prefer descriptive alias names over single-letter or abbreviated names, especially for longer-lived aliases
 * algorithm steps should do only 1 thing, don't try to do in 1 step what could be done in 2 or more
 * all calls which produce Completion Records should be annotated as `? Foo()`, `! Foo()`, or `Completion(Foo())` (except for the `NormalCompletion` AO and friends)
 * algorithms should either always produce a Completion Record or never produce a Completion Record
 * captured aliases in ACs should not be written to, even if the write is only observed within the AC
 * aliases that are captured by an AC should not be written to outside the AC after their capture
+
+### Alias Conventions
+
+* prefer descriptive, multi-word alias names over single-word names, especially for longer-lived aliases
+* the following words (including their plural forms) must always be abbreviated in alias names as the prescribed abbreviation; no other words may be abbreviated in alias names
+
+  | root word | chosen abbreviation |
+  | --- | --- |
+  | `argument` | `arg` |
+  | `asynchronous` | `async` |
+  | `attribute` | `attr` |
+  | `boolean` | `bool` |
+  | `character` | `char` |
+  | `constructor` | `ctor` |
+  | `declaration` | `decl` |
+  | `declarative` | `decl` |
+  | `descriptor` | `desc` |
+  | `environment` | `env` |
+  | `expression` | `expr` |
+  | `function` | `func` |
+  | `generator` | `gen` |
+  | `integer` | `int` |
+  | `object` | `obj` |
+  | `parameter` | `param` |
+  | `prototype` | `proto` |
+  | `reference` | `ref` |
+  | `regularExpression` | `regexp` |
+  | `statement` | `stmt` |
+  | `synchronous` | `sync` |
+  | `timeValue` | `tv` |
+  | `typedArray` | `ta` |
+
+  <small>Note that the above table should be kept consistent with [the CSV used by CI to automatically validate this convention](https://github.com/tc39/ecma262/blob/main/scripts/check-alias-abbreviations.csv).</small>
 
 ## Text Conventions
 
