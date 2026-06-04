@@ -62,15 +62,18 @@ Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no
 * to get the length of a List, use `the number of elements in _list_`
 
 ### Comparisons
-* use `=`, <code>&ne;</code>, `<`, <code>&le;</code>, `>`, and <code>&ge;</code> for mathematical value and bigint comparisons (except in asserts); prefer `=` over <code>&ne;</code>
-* use `is`, `is not`, `<`, <code>&le;</code>, `>`, and <code>&ge;</code> for number comparisons
-* use `SameValue(..., ...) is *true*` for equality comparison of symbols (except well-known) / objects / unknown ECMAScript language values
-* use `is` and `is not` for equality comparison of all other values, including booleans, strings, well-known symbols, null, undefined, enums, etc; don't use "is different from" or "is the same as"
-* prefer "if a is either b or c" over "if a is b or a is c"; use "one of" in place of "either" when more than 2 options
-* prefer "if a is c and b is c" over "if a and b are both c"
+* when comparing an alias/AO result/etc. against a single value or multiple options, it should be on the left and literal value(s) should be on the right
+* when comparing for equality against a single value, the preferred form depends upon the type of that value:
+  * `_x_ = …` or `_x_ ≠ …` for a bigint, mathematical value, or extended mathematical value
+  * `SameValue(_x_, …)` for an object, symbol (except well-known), or ECMAScript language value that has not been narrowed to a single type
+  * `_x_ is …` or `_x_ is not …` for anything else (boolean, number, string, well-known symbol, null, undefined, spec enum, etc.); don't use "is the same as" or "is different from"
+* when comparing for equality against multiple options,
+  * preserve explicit pairwise `=`/`≠`/`SameValue` (e.g., `_x_ = _option1_ or _x_ = _option2_ or _x_ = …`)
+  * consolidate `is`/`is not` using `either…or`/`neither…nor` for a pair of options (e.g., `_x_ is neither _option1_ nor _option2_`)
+  * consolide `is`/`is not` using `one of` for more than two options (e.g., `_x_ is not one of _option1_, _option2_, or _option3_`)
+* when making a relative comparison against a number, bigint, mathematical value, or extended mathematical value, use `<`, `≤`, `>`, or `≥`
 * presence in a List is tested with `_list_ contains _element_` or `_list_ does not contain _element_`, not `_element_ is an element of _list_` or `_element_ is in _list_`
 * prefer `whose … is …` over `whose … is that of …`
-* when performing an equality comparison between an alias and a constant, the alias should be on the LHS and the constant should be on the RHS
 * when comparing a value against both `undefined` and `null`, prefer the order `is either *undefined* or *null*` over `is either *null* or *undefined*` for consistency
 
 ## Algorithm Conventions
