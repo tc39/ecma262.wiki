@@ -70,7 +70,7 @@ Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no
 * when comparing for equality against multiple options,
   * preserve explicit pairwise `=`/`≠`/`SameValue` (e.g., `_x_ = _option1_ or _x_ = _option2_ or _x_ = …`)
   * consolidate `is`/`is not` using `either…or`/`neither…nor` for a pair of options (e.g., `_x_ is neither _option1_ nor _option2_`)
-  * consolide `is`/`is not` using `one of` for more than two options (e.g., `_x_ is not one of _option1_, _option2_, or _option3_`)
+  * consolidate `is`/`is not` using `one of` for more than two options (e.g., `_x_ is not one of _option1_, _option2_, or _option3_`)
 * when making a relative comparison against a number, bigint, mathematical value, or extended mathematical value, use `<`, `≤`, `>`, or `≥`
 * presence in a List is tested with `_list_ contains _element_` or `_list_ does not contain _element_`, not `_element_ is an element of _list_` or `_element_ is in _list_`
 * prefer `whose … is …` over `whose … is that of …`
