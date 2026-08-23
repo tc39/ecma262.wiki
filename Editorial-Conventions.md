@@ -48,7 +48,7 @@ Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no
 * don't use increment/decrement, increase/decrease, or add/subtract; instead, use the regular facilities, as in `set _x_ to _x_ + 1`
 * to create an untagged union of types,
   * If all types are singletons, use `A` (for 1 type), `either A or B` (for 2), or `one of A, B, or C` (for 3+)
-  * Else, use `an A` (for 1 type), `either an A or a B` (for 2), or `either an A, a B, or a C` (for 3+) where all types with >1 inhabitant are listed before all singletons
+  * Else, use `an A` (for 1 type), `either an A or a B` (for 2), or `either an A, a B, or a C` (for 3+) where all singleton types appear last
 * prefer `the empty String` over `*""*`
 
 ### Lists
@@ -69,8 +69,8 @@ Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no
   * `_x_ is …` or `_x_ is not …` for anything else (boolean, number, string, well-known symbol, null, undefined, spec enum, etc.); don't use "is the same as" or "is different from"
 * when comparing for equality against multiple options,
   * preserve explicit pairwise `=`/`≠`/`SameValue` (e.g., `_x_ = _option1_ or _x_ = _option2_ or _x_ = …`)
-  * consolidate `is`/`is not` using `either…or`/`neither…nor` for a pair of options (e.g., `_x_ is neither _option1_ nor _option2_`)
-  * consolidate `is`/`is not` using `one of` for more than two options (e.g., `_x_ is not one of _option1_, _option2_, or _option3_`)
+  * consolidate `is`/`is not` using union-of-singleton-types phrasing: `either…or`/`neither…nor` for 2 options or `one of` for 3+ (e.g., `_x_ is neither _option1_ nor _option2_`, `_x_ is not one of _option1_, _option2_, or _option3_`)
+* when comparing a value against a type, a union of types, or a union of types and values, use union-of-types phrasing that treats each individual value as an ad-hoc singleton type (e.g., `_x_ is either a String, +∞, or -∞`)
 * when making a relative comparison against a number, bigint, mathematical value, or extended mathematical value, use `<`, `≤`, `>`, or `≥`
 * presence in a List is tested with `_list_ contains _element_` or `_list_ does not contain _element_`, not `_element_ is an element of _list_` or `_element_ is in _list_`
 * prefer `whose … is …` over `whose … is that of …`
