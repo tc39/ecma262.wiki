@@ -31,6 +31,7 @@ Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no
 * use [`%` notation](https://tc39.es/ecma262/#sec-well-known-intrinsic-objects) to refer to intrinsic objects, not "the initial value of"
 * test for presence of a field using `_record_ has a/an [[X]] field`, not `_record_.[[X]] is present`
 * use `a`/`an`/`a new` for creating and referencing [values with identity](https://tc39.es/ecma262/multipage/notational-conventions.html#sec-identity); use `the` for referencing values without identity
+  * prefer `the empty String` over `*""*`
 * in an SDO invocation, use "the" before the SDO name iff all of the following hold:
   * the SDO name is a noun phrase
   * the SDO does not return a completion record
@@ -49,7 +50,6 @@ Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no
 * to create an untagged union of types,
   * If all types are singletons, use `A` (for 1 type), `either A or B` (for 2), or `one of A, B, or C` (for 3+)
   * Else, use `an A` (for 1 type), `either an A or a B` (for 2), or `either an A, a B, or a C` (for 3+) where all singleton types appear last
-* prefer `the empty String` over `*""*`
 
 ### Lists
 
