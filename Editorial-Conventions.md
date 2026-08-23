@@ -65,7 +65,7 @@ Ecma officially follows ISO/IEC directives. The editors of ECMA-262 have made no
 * when comparing an alias/AO result/etc. against a single value or multiple options, it should be on the left and literal value(s) should be on the right
 * when comparing for equality against a single value, the preferred form depends upon the type of that value:
   * `_x_ = …` or `_x_ ≠ …` for a bigint, mathematical value, or extended mathematical value
-  * `SameValue(_x_, …)` for an object, symbol (except well-known), or ECMAScript language value that has not been narrowed to a single type
+  * `SameValue(_x_, …) is *true*` for an object, symbol (except well-known), or ECMAScript language value that has not been narrowed to a single type
   * `_x_ is …` or `_x_ is not …` for anything else (boolean, number, string, well-known symbol, null, undefined, spec enum, etc.); don't use "is the same as" or "is different from"
 * when comparing for equality against multiple options,
   * preserve explicit pairwise `=`/`≠`/`SameValue` (e.g., `_x_ = _option1_ or _x_ = _option2_ or _x_ = …`)
